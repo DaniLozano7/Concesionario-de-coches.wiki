@@ -1,5 +1,3 @@
-## Concesionario-de-coches
-
 Bienvenido a la wiki de Concesionario-de-coches.
 
 Este repositorio ha sido creado para almacenar tres versiones diferentes de un mismo proyecto. El proyecto consistía en hacer un concesionario de coches, que debía permitir añadir, eliminar y mostrar coches entre otras funcionalidades. Como hemos dicho, contamos con tres versiones o commits:
